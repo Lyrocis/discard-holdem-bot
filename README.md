@@ -6,6 +6,8 @@ minimisation (MCCFR), then combined in play with equity-based rules, discard rea
 opponent modelling. Standard-library Python only; runs on Python 3.9 and later (the
 tournament used 3.11).
 
+**Result:** qualified for the 32-team finals, out of 61 teams.
+
 Made by a team of two, with help from AI coding assistants. The game, the rules and the match
 engine are the organisers' work; the engine is not included here.
 
