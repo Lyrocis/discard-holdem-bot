@@ -8,7 +8,7 @@ tournament used 3.11).
 
 **Result:** qualified for the 32-team finals, out of 61 teams.
 
-Made by a team of two, with help from AI coding assistants. The game, the rules and the match
+Made by [Lyrocis](https://github.com/Lyrocis) and Naman Sachdeva, with help from AI coding assistants. The game, the rules and the match
 engine are the organisers' work; the engine is not included here.
 
 ## The game
